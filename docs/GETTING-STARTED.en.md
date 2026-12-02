@@ -1,6 +1,6 @@
 # Start using Reading Cues
 
-Reading Cues marks some Chinese phrases with light colors and can mark terms you add yourself. You need desktop Chrome or Edge. Mobile browsers, Firefox and Safari are not adapted. The interface is primarily simplified Chinese; the labels below match it. [简体中文](GETTING-STARTED.zh-CN.md)
+Use desktop Chrome or Edge for the steps below. The extension marks phrases in Chinese text, including terms from your own dictionary. Its controls are in simplified Chinese, so this guide keeps the on-screen labels. Mobile browsers, Firefox and Safari are currently unsupported. [简体中文](GETTING-STARTED.zh-CN.md)
 
 ## Install
 
@@ -10,7 +10,7 @@ Reading Cues marks some Chinese phrases with light colors and can mark terms you
 4. Choose **Load unpacked** and select the folder containing `manifest.json`.
 5. Allow website access and reload existing pages. Ordinary pages are marked automatically.
 
-You do not have to enable every site separately. Any website restrictions you set in the browser take priority.
+With site access granted, open an ordinary web page with Chinese text. Marks should appear as you read. If they appear on some sites but not others, check which sites the browser allows the extension to read.
 
 ## Find the settings
 
@@ -33,7 +33,7 @@ To mark only `截止时间` (“deadline”):
 
 To keep automatic marks too, choose **自动标记词组（默认）**. Personal terms work alongside them. You can also select text on a page and add it through the right-click menu. Terms must contain 2–40 characters and match literally; synonyms are not added automatically.
 
-To suppress a term, add it under **这些表达不再提示**. Removing it from your personal dictionary only removes your addition; automatic rules may still select it.
+If a word keeps getting marked after you remove it from **我需要提示**, an automatic rule may also be picking it up. Add it under **这些表达不再提示** to stop marking it.
 
 ## Change colors, style and quantity
 

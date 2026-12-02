@@ -7,7 +7,9 @@
 
 ![Concept illustration: pastel bookmarks mark a paper route between a bus and a bookshop. Actual output appears below.](docs/assets/hero-en.jpg)
 
-Reading Cues is a free browser extension that marks some Chinese phrases with light colors, helping you see which characters belong together. Adjust the colors and number of marks, add your own terms, or use a horizontal reading guide or paragraph focus. It requires manual installation in desktop Chrome or Edge. Page text is processed on your computer and is never uploaded.
+Reading Cues gives some phrases on Chinese web pages a pale background so you can see which characters go together. If you often miss `截止时间` (deadline) in a notice, add it to your personal dictionary to mark it whenever it appears on a supported page.
+
+The extension is free and installs manually in desktop Chrome or Edge. It processes page text on your computer. You can adjust the colors and number of marks, follow a line with a reading ruler, or dim the area around the paragraph you're reading.
 
 The interface and phrase rules primarily support simplified Chinese.
 
@@ -17,7 +19,7 @@ Once installed and allowed to access websites, it marks ordinary pages automatic
 
 ![Actual extension output: the original Chinese notice on the left and phrase marks on the right.](docs/assets/cover.png)
 
-The default uses pastel colors at the lightest setting, 20%. A phrase keeps its color while you scroll. Colors do not indicate importance, and phrase selection can be wrong.
+The default palette uses several colors at 20% intensity. The same phrase keeps its color as you scroll. The colors group characters together and carry no ranking. If a phrase is split in the wrong place, you can adjust what gets marked in your dictionary.
 
 ## Add a term you often miss
 
